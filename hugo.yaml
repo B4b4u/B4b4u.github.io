@@ -1,0 +1,37 @@
+baseURL: "https://www.mnetwork.it/"
+languageCode: "it-it"
+title: "Michele Ciacci"
+theme: "PaperMod"
+
+params:
+  env: production
+  description: "Senior ICT Consultant | Cybersecurity & Networking"
+  author: "Michele Ciacci"
+
+  # Configurazione della Home Page come biglietto da visita
+  profileMode:
+    enabled: true
+    title: "Michele Ciacci"
+    subtitle: >
+      **Senior ICT Consultant & System Engineer.**
+      Oltre 20 anni di esperienza in Cybersecurity, Networking e soluzioni Open Source.
+      Supporto le aziende nella progettazione di infrastrutture sicure e resilienti.
+    imageUrl: "https://github.com/B4b4u.png"
+    imageTitle: "Michele Ciacci"
+    buttons:
+      - name: Portfolio / Progetti
+        url: "/posts"
+      - name: Contatti
+        url: "/contatti"
+
+  socialIcons:
+    - name: linkedin
+      url: "https://linkedin.com/in/michele-ciacci"
+    - name: github
+      url: "https://github.com/B4b4u"
+    - name: email
+      url: "mailto:michele.ciacci@mnetwork.it"
+
+  # Caratteristiche estetiche
+  defaultTheme: auto
+  ShowCodeCopyButtons: true
