@@ -1,6 +1,7 @@
 ---
 title: "Contatti"
 layout: "single"
+draft: false
 ---
 
 Se desideri collaborare su un progetto, richiedere una consulenza specialistica o semplicemente entrare in contatto, puoi utilizzare i riferimenti riportati di seguito.
