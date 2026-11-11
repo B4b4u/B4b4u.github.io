@@ -1,0 +1,17 @@
+{{- if .IsTranslated -}}
+    {{- if (ne .Layout "search") }}
+        {{- if or (.Param "author") (.Param "ShowReadingTime") (not .Date.IsZero) }}
+            {{- printf "&nbsp;|&nbsp;" | safeHTML -}}
+        {{- end -}}
+    {{- end -}}
+    <span>{{- i18n "translations" | default "Translations" }}:</span>
+    <ul class="i18n_list">
+        {{- range .Translations }}
+        <li>
+            <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">
+                {{- .Language.Label | default (.Lang | upper) -}}
+            </a>
+        </li>
+        {{- end }}
+    </ul>
+{{- end -}}

@@ -1,0 +1,528 @@
+/* ==========================================================================
+   MNetwork Design System & UI/UX Layer (Brand Tokens + WCAG AA Accessibility)
+   ========================================================================== */
+
+:root {
+    --gap: 24px;
+    --content-gap: 22px;
+    --nav-width: 1080px;
+    --main-width: 780px;
+    --header-height: 68px;
+    --footer-height: 76px;
+    --radius: 10px;
+
+    /* Light Mode Semantic Tokens */
+    --theme: #f8fafc;
+    --entry: #ffffff;
+    --primary: #0f172a;
+    --content: #1e293b;
+    --secondary: #475569;
+    --tertiary: #e2e8f0;
+    --border: #cbd5e1;
+    --code-bg: #f1f5f9;
+    --code-block-bg: #0f172a;
+
+    /* Brand & State Tokens */
+    --accent: #0369a1;
+    --accent-hover: #075985;
+    --accent-fg: #ffffff;
+    --accent-soft: rgba(3, 105, 161, 0.08);
+    --accent-border: rgba(3, 105, 161, 0.28);
+    --status-ok: #047857;
+    --status-ok-bg: rgba(4, 120, 87, 0.10);
+    --status-ok-border: rgba(4, 120, 87, 0.30);
+    --ring: #0284c7;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(15, 23, 42, 0.04);
+
+    /* Typography Stacks (100% Local / Zero Third-Party Font Requests) */
+    --font-sans: 'Inter', 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu, Cantarell, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root[data-theme="dark"] {
+    --theme: #0b1120;
+    --entry: #111827;
+    --primary: #f8fafc;
+    --content: #cbd5e1;
+    --secondary: #94a3b8;
+    --tertiary: #1e293b;
+    --border: #1e293b;
+    --code-bg: #162033;
+    --code-block-bg: #090d16;
+
+    --accent: #38bdf8;
+    --accent-hover: #7dd3fc;
+    --accent-fg: #090d16;
+    --accent-soft: rgba(56, 189, 248, 0.11);
+    --accent-border: rgba(56, 189, 248, 0.32);
+    --status-ok: #34d399;
+    --status-ok-bg: rgba(16, 185, 129, 0.14);
+    --status-ok-border: rgba(52, 211, 153, 0.32);
+    --ring: #38bdf8;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.55);
+}
+
+/* Base Typography & Surfaces */
+body {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.68;
+    background: var(--theme);
+    color: var(--content);
+    -webkit-font-smoothing: antialiased;
+}
+
+.list {
+    background: var(--theme);
+}
+
+code,
+pre,
+kbd,
+samp,
+.mono {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+}
+
+/* WCAG AA Keyboard Focus Rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+.button:focus-visible,
+.entry-link:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Sticky Header with Subtle Separation */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--theme) 88%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo a {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.logo a svg {
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+/* Accessible Touch Targets (44x44px min) in Header & Socials */
+#theme-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#theme-toggle:hover {
+    background: var(--tertiary);
+    color: var(--accent);
+}
+
+.lang-menu a {
+    min-width: 44px;
+    min-height: 36px;
+    padding: 0 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--entry);
+    color: var(--secondary);
+    justify-content: center;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-menu a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.menu {
+    column-gap: 1.25rem;
+}
+
+.menu a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--secondary);
+    transition: color 0.2s ease;
+}
+
+.menu a:hover,
+.menu .active {
+    color: var(--primary);
+}
+
+.menu .active {
+    font-weight: 600;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.4rem;
+    text-decoration-thickness: 2px;
+}
+
+/* Home Profile Hero Refinements */
+.profile .profile_inner {
+    max-width: 680px;
+    gap: 1.15rem;
+    padding: 1.5rem 0;
+}
+
+.profile img {
+    border-radius: 50%;
+    border: 2px solid var(--accent-border);
+    box-shadow: var(--shadow-md);
+    background: var(--entry);
+}
+
+.profile h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-top: 0.25rem;
+}
+
+.profile .profile_inner > span {
+    font-size: 1.06rem;
+    line-height: 1.7;
+    color: var(--secondary);
+}
+
+.profile .profile_inner > span strong {
+    color: var(--primary);
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--status-ok);
+    background: var(--status-ok-bg);
+    border: 1px solid var(--status-ok-border);
+    margin-bottom: 0.5rem;
+}
+
+.status-pill::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--status-ok);
+    box-shadow: 0 0 0 3px var(--status-ok-bg);
+}
+
+.social-icons {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.social-icons a {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    color: var(--secondary);
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    background: var(--tertiary);
+    color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* Primary & Secondary CTA Hierarchy (Min 46px height) */
+.profile .buttons {
+    max-width: 640px;
+    gap: 0.85rem;
+    margin-top: 0.35rem;
+}
+
+.profile .buttons .button {
+    min-height: 46px;
+    padding: 0.65rem 1.3rem;
+    font-size: 0.96rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    background: var(--entry);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile .buttons .button:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Primary CTA Button */
+.profile .buttons .button:first-child {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+}
+
+.profile .buttons .button:first-child .button-inner {
+    color: var(--accent-fg);
+}
+
+.profile .buttons .button:first-child:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* Post & Case Study Cards */
+.post-entry {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-entry:hover,
+.post-entry:focus-within {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.entry-content {
+    font-size: 15px;
+    -webkit-line-clamp: 3;
+}
+
+.entry-footer,
+.post-meta {
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+/* Content Links & Headings */
+.post-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.22rem;
+    font-weight: 500;
+}
+
+.post-content a:hover {
+    color: var(--accent-hover);
+}
+
+.post-content h2 {
+    margin-top: 2.2rem;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+    letter-spacing: -0.02em;
+}
+
+.post-content h3 {
+    margin-top: 1.6rem;
+    margin-bottom: 0.6rem;
+    letter-spacing: -0.01em;
+}
+
+/* Consulting Bento Grid & Cards (Servizi / Progetti / Contatti) */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin: 1.5rem 0 2rem;
+}
+
+@media (max-width: 680px) {
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.bento-card {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.35rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bento-card:hover {
+    border-color: var(--accent-border);
+    box-shadow: var(--shadow-md);
+}
+
+.bento-card h3 {
+    margin: 0 !important;
+    font-size: 1.15rem;
+    color: var(--primary);
+}
+
+.bento-card p {
+    margin: 0 !important;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--secondary);
+}
+
+.bento-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.tech-tag {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--accent-border);
+}
+
+.callout-box {
+    background: var(--entry);
+    border: 1px solid var(--accent-border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.4rem;
+    margin: 1.5rem 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.callout-box p:last-child {
+    margin-bottom: 0;
+}
+
+.cta-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.55rem 1.2rem;
+    margin-top: 0.75rem;
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: var(--accent-fg) !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cta-inline:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+/* Keyboard & Touch Accessible Copy Code Button */
+div.highlight:focus-within .copy-code,
+pre:focus-within .copy-code,
+.copy-code:focus-visible {
+    display: block;
+}
+
+@media (hover: none) {
+    .copy-code {
+        display: block;
+    }
+}
+
+.copy-code {
+    min-height: 32px;
+    padding: 4px 10px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+}
+
+/* Search Input Polish */
+#searchbox #searchInput {
+    min-height: 48px;
+    padding: 0 1rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--primary);
+}
+
+#searchbox #searchInput:focus {
+    border-color: var(--accent);
+}
+
+/* Footer Polish */
+.footer {
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.top-link {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

@@ -1,28 +1,169 @@
 baseURL: "https://www.mnetwork.it/"
-languageCode: "it-it"
+defaultContentLanguage: "it"
+defaultContentLanguageInSubdir: false
 title: "Michele Ciacci"
 theme: "PaperMod"
+enableRobotsTXT: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+
+outputFormats:
+  llms:
+    mediaType: "text/plain"
+    baseName: "llms"
+    isPlainText: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+    - llms
+
+languages:
+  it:
+    label: "Italiano"
+    locale: "it-IT"
+    weight: 1
+    title: "Michele Ciacci"
+    params:
+      description: "Michele Ciacci — Senior ICT Consultant e Security Architect. Oltre 20 anni di esperienza in Cybersecurity, Enterprise Networking e infrastrutture critiche ad alta affidabilità."
+      languageAltTitle: "Switch to Italian"
+      footer:
+        text: "P.IVA 05537440285 · [Archivio](/archivio/) · [Privacy](/privacy/) · [security.txt](/.well-known/security.txt)"
+      profileMode:
+        enabled: true
+        title: "Michele Ciacci"
+        subtitle: >
+          <span class="status-pill">Disponibile per consulenze B2B &amp; Enterprise</span><br>
+          **Senior ICT Consultant &amp; Security Architect.**
+          Oltre 20 anni di esperienza in **Cybersecurity**, **Enterprise Networking** e **Infrastrutture Critiche ad Alta Affidabilità**.
+          Affianco aziende strutturate e direzioni IT nella progettazione, messa in sicurezza e governo di architetture resilienti e ibride.
+        imageUrl: "images/profile.png"
+        imageTitle: "Michele Ciacci — B4b4u / MNetwork"
+        imageWidth: 165
+        imageHeight: 165
+        buttons:
+          - name: "Richiedi Consulenza"
+            url: "/contatti/"
+          - name: "Servizi & Competenze"
+            url: "/servizi/"
+          - name: "Casi Studio"
+            url: "/progetti/"
+    menu:
+      main:
+        - identifier: servizi
+          name: "Servizi"
+          url: "servizi/"
+          weight: 10
+        - identifier: progetti
+          name: "Casi Studio"
+          url: "progetti/"
+          weight: 20
+        - identifier: posts
+          name: "Articoli"
+          url: "posts/"
+          weight: 30
+        - identifier: search
+          name: "Cerca"
+          url: "search/"
+          weight: 40
+        - identifier: contatti
+          name: "Contatti"
+          url: "contatti/"
+          weight: 50
+
+  en:
+    label: "English"
+    locale: "en-US"
+    weight: 2
+    title: "Michele Ciacci"
+    params:
+      description: "Michele Ciacci — Senior ICT Consultant and Security Architect. Over 20 years of experience in Cybersecurity, Enterprise Networking, and High-Availability Infrastructure."
+      languageAltTitle: "Passa alla versione inglese"
+      footer:
+        text: "VAT IT05537440285 · [Archive](/en/archives/) · [Privacy](/en/privacy/) · [security.txt](/.well-known/security.txt)"
+      profileMode:
+        enabled: true
+        title: "Michele Ciacci"
+        subtitle: >
+          <span class="status-pill">Available for B2B &amp; Enterprise Advisory</span><br>
+          **Senior ICT Consultant &amp; Security Architect.**
+          Over 20 years of experience in **Cybersecurity**, **Enterprise Networking**, and **Mission-Critical Infrastructure**.
+          Partnering with organizations and IT leaders to architect, harden, and govern resilient hybrid systems.
+        imageUrl: "images/profile.png"
+        imageTitle: "Michele Ciacci — B4b4u / MNetwork"
+        imageWidth: 165
+        imageHeight: 165
+        buttons:
+          - name: "Book a Consultation"
+            url: "/en/contact/"
+          - name: "Services & Expertise"
+            url: "/en/services/"
+          - name: "Case Studies"
+            url: "/en/case-studies/"
+    menu:
+      main:
+        - identifier: servizi
+          name: "Services"
+          url: "services/"
+          weight: 10
+        - identifier: progetti
+          name: "Case Studies"
+          url: "case-studies/"
+          weight: 20
+        - identifier: posts
+          name: "Insights"
+          url: "posts/"
+          weight: 30
+        - identifier: search
+          name: "Search"
+          url: "search/"
+          weight: 40
+        - identifier: contatti
+          name: "Contact"
+          url: "contact/"
+          weight: 50
 
 params:
   env: production
-  description: "Senior ICT Consultant | Cybersecurity & Networking"
+  keywords:
+    - "Michele Ciacci"
+    - "MNetwork"
+    - "Cybersecurity Architect"
+    - "Enterprise Networking"
+    - "Senior ICT Consultant"
+    - "Zero-Trust"
+    - "NIS2"
+    - "High Availability Infrastructure"
   author: "Michele Ciacci"
+  images:
+    - "images/og-cover.png"
 
-  # Configurazione della Home Page come biglietto da visita
-  profileMode:
-    enabled: true
-    title: "Michele Ciacci"
-    subtitle: >
-      **Senior ICT Consultant & System Engineer.**
-      Oltre 20 anni di esperienza in Cybersecurity, Networking e soluzioni Open Source.
-      Supporto le aziende nella progettazione di infrastrutture sicure e resilienti.
-    imageUrl: "https://github.com/B4b4u.png"
-    imageTitle: "Michele Ciacci"
-    buttons:
-      - name: Portfolio / Progetti
-        url: "/posts"
-      - name: Contatti
-        url: "/contatti"
+  label:
+    text: "Michele Ciacci"
+    icon: "images/logo-badge.svg"
+    iconHeight: 34
+
+  schema:
+    publisherType: "Person"
+    sameAs:
+      - "https://linkedin.com/in/michele-ciacci"
+      - "https://github.com/B4b4u"
+
+  assets:
+    favicon: "/favicon.ico"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+    safari_pinned_tab: "/safari-pinned-tab.svg"
+    theme_color: "#0b1120"
+    msapplication_TileColor: "#0b1120"
 
   socialIcons:
     - name: linkedin
@@ -32,6 +173,18 @@ params:
     - name: email
       url: "mailto:michele.ciacci@mnetwork.it"
 
-  # Caratteristiche estetiche
   defaultTheme: auto
+  ShowReadingTime: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
   ShowCodeCopyButtons: true
+  ShowWordCount: false
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.35
+    minMatchCharLength: 2
+    keys: ["title", "permalink", "summary", "content"]

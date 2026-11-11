@@ -1,21 +1,26 @@
 ---
 title: "Benvenuti su MNetwork"
 date: 2026-05-15
+translationKey: "welcome"
+description: "Nasce lo spazio digitale di Michele Ciacci dedicato ad architetture di rete enterprise, Cybersecurity e infrastrutture critiche ad alta affidabilità."
+summary: "Dopo oltre vent'anni di esperienza nel settore ICT, raccolgo in questo spazio progetti, competenze e approfondimenti su Enterprise Networking, Cybersecurity e infrastrutture resilienti."
 draft: false
-tags: ["Profilo", "Networking", "Cybersecurity"]
+tags: ["Profilo", "Networking", "Cybersecurity", "Infrastrutture"]
 showToc: false
 ---
 
-Dopo oltre vent'anni di esperienza nel settore ICT, ho deciso di raccogliere in questo spazio i miei progetti, le mie competenze e la mia visione sull'evoluzione tecnologica.
+Dopo oltre vent'anni di esperienza nel settore ICT, ho deciso di raccogliere in questo spazio i miei progetti, le mie competenze e la mia visione sull'evoluzione delle infrastrutture aziendali.
 
-Il mio percorso professionale mi ha portato a gestire infrastrutture critiche e ambienti server complessi, con un focus costante sulla **sicurezza informatica** e sull'efficienza delle soluzioni **Open Source**. Oggi opero come professionista indipendente, unendo solide competenze tecniche in ambito Networking e Sistemistico a doti manageriali e di leadership.
+Il mio percorso professionale mi ha portato a progettare e governare ambienti server e reti complesse, con un focus costante sulla **sicurezza informatica**, sulla continuità operativa e sull'integrazione equilibrata tra tecnologie **Enterprise Tier-1** e piattaforme **Open Source** ad alta affidabilità. Oggi opero come consulente indipendente, unendo competenze verticali in ambito Networking e Cybersecurity a capacità di governance e direzione tecnica.
 
 ### Cosa troverete qui
-In questo sito condividerò approfondimenti relativi a:
-* **Infrastrutture di rete:** Progettazione e hardening di sistemi complessi.
-* **Cybersecurity:** Strategie di protezione e analisi del rischio.
-* **Open Source:** Implementazione di piattaforme come Proxmox, OPNsense e cluster Ceph.
+In questo spazio condividerò note architetturali e approfondimenti relativi a:
+* **Enterprise Networking:** progettazione di reti multi-sede, segmentazione Zero-Trust e sicurezza perimetrale NGFW.
+* **Cybersecurity & Resilienza:** riduzione della superficie d'attacco, analisi del rischio, visibilità e allineamento normativo.
+* **Infrastrutture Critiche & Hybrid IT:** consolidamento data center, cluster in alta affidabilità, storage distribuito e strategie di Disaster Recovery.
 
-L'obiettivo è trasformare la complessità tecnica in soluzioni scalabili e sicure.
+Per una panoramica sulle aree di consulenza puoi consultare la pagina [Servizi & Competenze](/servizi/) o esplorare alcuni [Casi Studio rappresentativi](/progetti/).
+
+L'obiettivo è sempre lo stesso: trasformare la complessità tecnologica in architetture solide, documentate e sicure.
 
 *Michele Ciacci*

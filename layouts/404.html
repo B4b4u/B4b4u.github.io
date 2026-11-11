@@ -1,0 +1,14 @@
+{{- define "main" }}
+<div class="callout-box" style="text-align: center; margin-top: 3rem;">
+    <h1 style="font-size: 3.5rem; margin-bottom: 0.5rem;">404</h1>
+    {{- if eq .Lang "it" }}
+    <strong>Pagina non trovata</strong>
+    <p>L'indirizzo richiesto non è disponibile o è stato spostato.</p>
+    <a class="cta-inline" href="/">Torna alla Home →</a>
+    {{- else }}
+    <strong>Page not found</strong>
+    <p>The requested URL could not be found or has been moved.</p>
+    <a class="cta-inline" href="/en/">Back to Home →</a>
+    {{- end }}
+</div>
+{{- end }}
