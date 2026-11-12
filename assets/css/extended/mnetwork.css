@@ -161,7 +161,7 @@ summary:focus-visible,
 }
 
 .menu {
-    column-gap: 1.25rem;
+    column-gap: 1.1rem;
 }
 
 .menu a {
@@ -464,6 +464,222 @@ summary:focus-visible,
 .cta-inline:hover {
     background: var(--accent-hover);
     transform: translateY(-1px);
+}
+
+/* Case Studies Portfolio Hub & Executive Project Briefs */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+    margin: 1.5rem 0 2.2rem;
+}
+
+.project-card {
+    position: relative;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.6rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.project-card-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.project-sector-pill {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: var(--tertiary);
+    color: var(--secondary);
+}
+
+.project-card h2,
+.project-card h3 {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-size: 1.28rem;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+}
+
+.project-card h2 a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.project-card h2 a:hover {
+    color: var(--accent);
+}
+
+.project-card-desc {
+    margin: 0 !important;
+    font-size: 0.97rem;
+    line-height: 1.62;
+    color: var(--secondary);
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0.35rem 0;
+}
+
+@media (max-width: 680px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.kpi-item {
+    background: var(--theme);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.65rem 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.kpi-value {
+    font-family: var(--font-mono);
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.25;
+}
+
+.kpi-label {
+    font-size: 0.76rem;
+    line-height: 1.3;
+    color: var(--secondary);
+}
+
+.project-card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--border);
+}
+
+.project-card-footer .tech-tags {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.project-link-btn {
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--accent) !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+    padding: 0.35rem 0.75rem;
+    border-radius: 7px;
+    border: 1px solid var(--accent-border);
+    background: var(--accent-soft);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.project-link-btn:hover {
+    background: var(--accent);
+    color: var(--accent-fg) !important;
+}
+
+/* Single Project Brief Header & Metadata */
+.project-meta-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1.25rem 0 0.85rem;
+    padding: 0.9rem 1rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+@media (max-width: 680px) {
+    .project-meta-bar {
+        grid-template-columns: 1fr;
+    }
+}
+
+.project-meta-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.project-meta-key {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+}
+
+.project-meta-val {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.arch-diagram {
+    margin: 1.5rem 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    background: #0f172a;
+}
+
+.arch-diagram img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 !important;
+}
+
+.arch-caption {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: #94a3b8;
+    background: #0b1120;
+    padding: 0.55rem 1rem;
+    border-top: 1px solid #1e293b;
+    text-align: center;
+}
+
+.project-bottom-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
 }
 
 /* Keyboard & Touch Accessible Copy Code Button */

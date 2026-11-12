@@ -31,14 +31,15 @@ Se desideri valutare una collaborazione progettuale, richiedere un **audit indip
       <span class="tech-tag">Advisory Direzionale</span>
       <span class="tech-tag">Audit Rete &amp; Sicurezza</span>
       <span class="tech-tag">Progetti Chiavi in Mano</span>
+      <span class="tech-tag">Formazione &amp; Talk</span>
     </div>
   </div>
 </div>
 
 ### Informazioni utili per il primo contatto
 Per ricevere un riscontro subito mirato, puoi indicare sinteticamente:
-* **Contesto organizzativo** (es. settore, sedi coinvolte o architettura attuale).
-* **Obiettivo prioritario** (es. security assessment, rifacimento rete/NGFW, consolidamento data center, compliance NIS2).
+* **Contesto organizzativo** (es. settore, sedi coinvolte, architettura attuale o evento formativo/divulgativo).
+* **Obiettivo prioritario** (es. security assessment, rifacimento rete/NGFW, consolidamento data center, compliance NIS2, [formazione team IT o speech](/formazione/)).
 * **Tempistiche previste** o eventuali scadenze progettuali.
 
 ### Riservatezza & Segnalazioni di Sicurezza
@@ -47,4 +48,4 @@ Per lo scambio di documentazione riservata è prassi operare previa sottoscrizio
 ---
 
 **Michele Ciacci** — Senior ICT Consultant & Security Architect  
-*P.IVA 05537440285*
+*P.IVA 05784050287*

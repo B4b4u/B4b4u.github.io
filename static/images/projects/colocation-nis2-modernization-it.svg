@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.4" font-weight="700" letter-spacing="0.8">ARCHITETTURA TARGET DI MASSIMA · MIGRAZIONE COLOCATION 10G, MODERNIZZAZIONE ICT &amp; ISO 27001 / NIS2</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="10.6">Cutover VxLAN su IPsec Aggregate → Rete L3 BGP · Stack IAM/MFA &amp; Hypervisor Open Source · VPN B2B CGNAT · SGSI</text>
+
+  <!-- Row 1: HQ <-> 10G Overlay/BGP Bridge <-> New Colocation DC -->
+  <rect x="56" y="76" width="340" height="112" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="226" y="101" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Sede Headquarter (HQ) · Rete &amp; Perimetro</text>
+  <text x="226" y="123" text-anchor="middle" fill="#cbd5e1" font-size="10">NGFW Perimetrale · Audit Subnet &amp; Segregazione VLAN</text>
+  <text x="226" y="143" text-anchor="middle" fill="#cbd5e1" font-size="10">Accessi Remoti VPN con MFA · Protezione Endpoint</text>
+  <text x="226" y="165" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Dismissione estensioni L2 rigide su fibra legacy</text>
+
+  <!-- Center Interconnect Bridge -->
+  <line x1="396" y1="132" x2="564" y2="132" stroke="#38bdf8" stroke-width="2.2"/>
+  <rect x="412" y="96" width="136" height="72" rx="8" fill="#162033" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="480" y="117" text-anchor="middle" fill="#7dd3fc" font-size="10.2" font-weight="700">WAN 10 Gbps + Backup</text>
+  <text x="480" y="135" text-anchor="middle" fill="#cbd5e1" font-size="9.3">Fase 1: VxLAN / IPsec Agg.</text>
+  <text x="480" y="152" text-anchor="middle" fill="#34d399" font-size="9.3" font-weight="600">Fase 2: Full-Routed BGP</text>
+
+  <rect x="564" y="76" width="340" height="112" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="734" y="101" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Nuovo Polo Data Center in Colocation</text>
+  <text x="734" y="123" text-anchor="middle" fill="#cbd5e1" font-size="10">Consolidamento Server &amp; Evoluzione Hypervisor su SAN</text>
+  <text x="734" y="143" text-anchor="middle" fill="#cbd5e1" font-size="10">Centralizzazione Uscita Internet &amp; Ispezione NGFW</text>
+  <text x="734" y="165" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Ottimizzazione Log Collector, WAF &amp; DMZ Servizi</text>
+
+  <!-- Connectors to Row 2 -->
+  <line x1="261" y1="188" x2="261" y2="220" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="699" y1="188" x2="699" y2="220" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <!-- Row 2 Left: IAM, MFA, DNS & Data Protection -->
+  <rect x="56" y="220" width="410" height="112" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="261" y="245" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Modernizzazione IAM, MFA, DNS &amp; Data Protection</text>
+  <text x="261" y="267" text-anchor="middle" fill="#cbd5e1" font-size="10">Sostituzione directory monolitica legacy con stack modulare</text>
+  <text x="261" y="287" text-anchor="middle" fill="#cbd5e1" font-size="10">Portale Self-Service Password, MFA centralizzata &amp; DNS</text>
+  <text x="261" y="309" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Strategia Backup 3-2-1 Immutabile, Cifratura &amp; Restore Test</text>
+
+  <!-- Row 2 Right: B2B IPsec Standardization & VA/PT -->
+  <rect x="494" y="220" width="410" height="112" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="699" y="245" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Interconnessioni VPN B2B &amp; Sicurezza Perimetrale</text>
+  <text x="699" y="267" text-anchor="middle" fill="#cbd5e1" font-size="10">Standard VPN Site-to-Site IKEv2 (AES-256-GCM / ECP PFS)</text>
+  <text x="699" y="287" text-anchor="middle" fill="#cbd5e1" font-size="10">Doppio NAT simmetrico su CGNAT (RFC 6598) zero-overlap</text>
+  <text x="699" y="309" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Vulnerability Assessment, Penetration Test &amp; Web Hardening</text>
+
+  <!-- Connectors to Row 3 -->
+  <line x1="261" y1="332" x2="261" y2="364" stroke="#34d399" stroke-width="1.8"/>
+  <line x1="699" y1="332" x2="699" y2="364" stroke="#34d399" stroke-width="1.8"/>
+
+  <!-- Row 3: ISO/IEC 27001 SGSI & NIS2 Supply Chain Governance -->
+  <rect x="56" y="364" width="848" height="128" rx="10" fill="#162033" stroke="#34d399" stroke-width="1.6"/>
+  <text x="480" y="392" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Governance Operativa ICT, Certificazione ISO/IEC 27001:2022 &amp; Qualifica NIS2 Supply Chain</text>
+  <text x="480" y="416" text-anchor="middle" fill="#cbd5e1" font-size="10.2">Formalizzazione Procedure ICT: Controllo Accessi, Change Mgmt, Patch &amp; Vulnerability, Backup, Incident Handling</text>
+  <text x="480" y="438" text-anchor="middle" fill="#cbd5e1" font-size="10.2">Allineamento controlli tecnici Annex A, Asset Inventory, raccolta evidenze oggettive e affiancamento in sede di Audit</text>
+  <text x="480" y="464" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="600">Conformità ai requisiti di sicurezza della filiera (Vendor Risk Assessment &amp; Incident Reporting per committenti NIS2)</text>
+</svg>

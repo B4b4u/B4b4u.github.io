@@ -32,7 +32,7 @@ I partner with enterprises, multi-site organizations, and IT leaders to architec
       <span class="tech-tag">Zero-Trust IT/OT</span>
       <span class="tech-tag">EDR / SIEM</span>
       <span class="tech-tag">Risk Assessment</span>
-      <span class="tech-tag">NIS2 / ISO 27001</span>
+      <span class="tech-tag">NIS2 · ISO 27001 · IEC 62443</span>
     </div>
   </div>
 
@@ -68,7 +68,7 @@ Every engagement follows a disciplined engineering methodology designed to leave
 1. **Assessment & Risk Analysis:** mapping current topology, identifying single points of failure (*SPOFs*), performance bottlenecks, and security exposures.
 2. **Target Architecture & PoC:** defining the blueprint, selecting the optimal technology stack objectively, and validating critical paths ahead of rollout.
 3. **Controlled Execution & Cutover:** staged production deployment minimizing maintenance windows, with *security-by-design* policies enforced from day one.
-4. **Documentation & Handover:** delivering up-to-date network diagrams, operational *runbooks*, and direct knowledge transfer to internal IT teams.
+4. **Documentation & Handover:** delivering up-to-date network diagrams, operational *runbooks*, and direct knowledge transfer to internal IT teams—complemented on request by dedicated [Technical Training & Speaking](/en/training/) programs on enterprise Linux, cybersecurity, and cryptography.
 
 <div class="callout-box">
   <strong>Planning an infrastructure transformation or security assessment?</strong>

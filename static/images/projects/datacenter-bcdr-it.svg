@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.6" font-weight="700" letter-spacing="0.9">ARCHITETTURA TARGET DI MASSIMA · CONSOLIDAMENTO MULTI-DC, BC ACTIVE-ACTIVE &amp; DR</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="10.8">1.000+ VM · SDN Overlay VxLAN &amp; Firewall E-W · Metro-Cluster Storage NVMe (RPO=0) · Tri-Sito &amp; Cloud DR</text>
+
+  <!-- Row 1: Edge BGP Routing + Cloud DR -->
+  <rect x="56" y="72" width="552" height="54" rx="8" fill="#162033" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="332" y="95" text-anchor="middle" fill="#7dd3fc" font-size="11.8" font-weight="700">Routing Perimetrale eBGP / iBGP Multi-Homed &amp; Firewall N-S</text>
+  <text x="332" y="113" text-anchor="middle" fill="#cbd5e1" font-size="10.1">Fibra Ottica Dedicata Inter-DC · Gateway SDN Tier-0 · Failover Annunci BGP</text>
+
+  <line x1="608" y1="99" x2="644" y2="99" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3"/>
+
+  <rect x="644" y="72" width="260" height="54" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="774" y="95" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Cloud DR Site (vDC)</text>
+  <text x="774" y="113" text-anchor="middle" fill="#94a3b8" font-size="10.1">Replica WAN &amp; Failover BGP</text>
+
+  <!-- Connectors into Active-Active Metro Zone -->
+  <line x1="246" y1="126" x2="246" y2="150" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="520" y1="126" x2="520" y2="150" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="774" y1="126" x2="774" y2="150" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Row 2: Active-Active Metro Cluster Container -->
+  <rect x="56" y="150" width="848" height="236" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="480" y="172" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="0.6">POLO METROPOLITANO ACTIVE-ACTIVE (SITO A + SITO B) · FABRIC SDN ESTESA &amp; SAN DUAL-FABRIC</text>
+
+  <!-- Site A Compute -->
+  <rect x="74" y="186" width="342" height="86" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="245" y="209" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Data Center Primario (Sito A) · Compute &amp; SDN</text>
+  <text x="245" y="229" text-anchor="middle" fill="#cbd5e1" font-size="10">Cluster Hypervisor 25GbE · Router Tier-1 &amp; Firewall E-W</text>
+  <text x="245" y="249" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Consolidamento 1.000+ VM &amp; Cluster DB Mission-Critical</text>
+
+  <!-- Site B Compute -->
+  <rect x="544" y="186" width="342" height="86" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="715" y="209" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Data Center Secondario BC (Sito B) · Compute &amp; SDN</text>
+  <text x="715" y="229" text-anchor="middle" fill="#cbd5e1" font-size="10">Cluster Hypervisor 25GbE · Router Tier-1 &amp; Firewall E-W</text>
+  <text x="715" y="249" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">Mobilità Live dei Carichi &amp; Nodi DB Standby Multi-Sito</text>
+
+  <!-- SDN Bridge between Site A & B Compute -->
+  <line x1="416" y1="229" x2="544" y2="229" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="432" y="208" width="96" height="42" rx="6" fill="#162033" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="480" y="225" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="700">VxLAN / L3</text>
+  <text x="480" y="241" text-anchor="middle" fill="#cbd5e1" font-size="9">SDN Stretched</text>
+
+  <!-- Vertical Compute-to-SAN links -->
+  <line x1="245" y1="272" x2="245" y2="286" stroke="#475569" stroke-width="1.8"/>
+  <line x1="715" y1="272" x2="715" y2="286" stroke="#475569" stroke-width="1.8"/>
+  <!-- Cross-Site Multipath SAN lines -->
+  <line x1="340" y1="272" x2="620" y2="286" stroke="#34d399" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.75"/>
+  <line x1="620" y1="272" x2="340" y2="286" stroke="#34d399" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.75"/>
+
+  <!-- Site A Storage -->
+  <rect x="74" y="286" width="342" height="84" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.5"/>
+  <text x="245" y="309" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Storage Full-NVMe &amp; SAN FC (Sito A)</text>
+  <text x="245" y="329" text-anchor="middle" fill="#cbd5e1" font-size="10">Pool NVMe + Flash Compression · Cluster NAS Scale-Out</text>
+  <text x="245" y="349" text-anchor="middle" fill="#34d399" font-size="9.8" font-weight="600">Dual-Fabric FC Ridondata · Backup Proxy LAN-Free</text>
+
+  <!-- Site B Storage -->
+  <rect x="544" y="286" width="342" height="84" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.5"/>
+  <text x="715" y="309" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Storage Speculare Full-NVMe &amp; SAN FC (Sito B)</text>
+  <text x="715" y="329" text-anchor="middle" fill="#cbd5e1" font-size="10">Replica Sincrona Active-Active · Multipath Cross-Site</text>
+  <text x="715" y="349" text-anchor="middle" fill="#34d399" font-size="9.8" font-weight="600">ISL Fibre Channel Dedicati · Repository Backup Secondario</text>
+
+  <!-- Metro Mirror Bridge between Site A & B Storage -->
+  <line x1="416" y1="328" x2="544" y2="328" stroke="#34d399" stroke-width="2"/>
+  <rect x="432" y="307" width="96" height="42" rx="6" fill="#162033" stroke="#34d399" stroke-width="1.2"/>
+  <text x="480" y="324" text-anchor="middle" fill="#6ee7b7" font-size="9.8" font-weight="700">Metro Mirror</text>
+  <text x="480" y="340" text-anchor="middle" fill="#cbd5e1" font-size="9">Sync RPO = 0</text>
+
+  <!-- Connectors to Row 3 -->
+  <line x1="262" y1="386" x2="262" y2="416" stroke="#34d399" stroke-width="1.8"/>
+  <line x1="698" y1="386" x2="698" y2="416" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <!-- Row 3: Site C Witness/Tape Vault & Migration/Validation -->
+  <rect x="56" y="416" width="412" height="88" rx="10" fill="#162033" stroke="#34d399" stroke-width="1.6"/>
+  <text x="262" y="441" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Terzo Sito Campus (Sito C) · Quorum &amp; Tape Vault</text>
+  <text x="262" y="462" text-anchor="middle" fill="#cbd5e1" font-size="10">Witness IP Quorum indipendente anti Split-Brain</text>
+  <text x="262" y="482" text-anchor="middle" fill="#6ee7b7" font-size="9.8" font-weight="600">Tape Library Robotizzata su FC · Air-Gap Fisico (3-2-1-1)</text>
+
+  <rect x="492" y="416" width="412" height="88" rx="10" fill="#162033" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="698" y="441" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">Bonifica 3 Farm, Migrazione &amp; Collaudo Hard-Down</text>
+  <text x="698" y="462" text-anchor="middle" fill="#cbd5e1" font-size="10">Bonifica conflitti su 100+ VLAN · Live &amp; Quick Migration</text>
+  <text x="698" y="482" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="600">Fault-Injection fisica: perdita intero sito, ToR, HBA e PDU</text>
+</svg>

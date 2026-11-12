@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.4" font-weight="700" letter-spacing="0.8">REMEDIATION &amp; CENTRALIZATION BLUEPRINT · PERIPHERAL SERVER ROOMS TO CORE HA DC</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="10.8">Hardware &amp; Network Audit · NGFW &amp; Identity Lockdown · Local Server Room Decommissioning · Core DC Onboarding</text>
+
+  <!-- Row 1: 3-Step Execution Methodology -->
+  <rect x="56" y="72" width="264" height="68" rx="8" fill="#111827" stroke="#475569" stroke-width="1.4"/>
+  <text x="188" y="94" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">1. Field &amp; Forensic Audit</text>
+  <text x="188" y="112" text-anchor="middle" fill="#cbd5e1" font-size="9.8">35+ Subnets · Racks/UPS · RAID Health</text>
+  <text x="188" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5">Hardcoded IP, RADIUS &amp; USB mapping</text>
+
+  <line x1="320" y1="106" x2="348" y2="106" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <rect x="348" y="72" width="264" height="68" rx="8" fill="#162033" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="480" y="94" text-anchor="middle" fill="#7dd3fc" font-size="11.4" font-weight="700">2. Containment &amp; Hardening</text>
+  <text x="480" y="112" text-anchor="middle" fill="#cbd5e1" font-size="9.8">NGFW/VPN management plane lockdown</text>
+  <text x="480" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5">IP conflict cleanup &amp; AD privilege reset</text>
+
+  <line x1="612" y1="106" x2="640" y2="106" stroke="#34d399" stroke-width="1.8"/>
+
+  <rect x="640" y="72" width="264" height="68" rx="8" fill="#162033" stroke="#34d399" stroke-width="1.5"/>
+  <text x="772" y="94" text-anchor="middle" fill="#6ee7b7" font-size="11.4" font-weight="700">3. Migration &amp; Decommissioning</text>
+  <text x="772" y="112" text-anchor="middle" fill="#cbd5e1" font-size="9.8">VM &amp; License onboarding to Core DC</text>
+  <text x="772" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5">Retirement of &gt;10yr EoL HW &amp; OS</text>
+
+  <!-- Main Body: Left Zone (Hardened Peripheral Campus) -->
+  <rect x="56" y="164" width="374" height="340" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="243" y="187" text-anchor="middle" fill="#38bdf8" font-size="10.4" font-weight="700" letter-spacing="0.4">HARDENED PERIPHERAL CAMPUS (EDGE-ONLY FOOTPRINT)</text>
+
+  <rect x="74" y="204" width="338" height="82" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="243" y="227" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Hardened HA Perimeter NGFW Pair</text>
+  <text x="243" y="247" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Isolated Mgmt Plane · Least-Privilege ACLs</text>
+  <text x="243" y="267" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">Segmented gateways across 35+ floor subnets</text>
+
+  <line x1="243" y1="286" x2="243" y2="304" stroke="#475569" stroke-width="1.8"/>
+
+  <rect x="74" y="304" width="338" height="82" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="243" y="327" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Core/Floor Switching &amp; Enterprise Wi-Fi</text>
+  <text x="243" y="347" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Structured IPAM/DHCP (zero IP collisions)</text>
+  <text x="243" y="367" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">Redundant 802.1X / RADIUS authentication</text>
+
+  <line x1="243" y1="386" x2="243" y2="404" stroke="#475569" stroke-width="1.8"/>
+
+  <rect x="74" y="404" width="338" height="82" rx="8" fill="#111827" stroke="#475569" stroke-width="1.4"/>
+  <text x="243" y="427" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Classrooms, AV Control &amp; Research Labs</text>
+  <text x="243" y="447" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Strict VLAN isolation for Labs / Teaching / AV</text>
+  <text x="243" y="467" text-anchor="middle" fill="#6ee7b7" font-size="9.6" font-weight="600">Zero critical servers or NAS left on-site</text>
+
+  <!-- Center Bridges -->
+  <line x1="430" y1="245" x2="530" y2="245" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="434" y="224" width="92" height="42" rx="6" fill="#162033" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="480" y="241" text-anchor="middle" fill="#7dd3fc" font-size="9.6" font-weight="700">Campus Fiber</text>
+  <text x="480" y="257" text-anchor="middle" fill="#cbd5e1" font-size="8.8">HA L3 Uplinks</text>
+
+  <line x1="430" y1="345" x2="530" y2="345" stroke="#34d399" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="434" y="324" width="92" height="42" rx="6" fill="#162033" stroke="#34d399" stroke-width="1.2"/>
+  <text x="480" y="341" text-anchor="middle" fill="#6ee7b7" font-size="9.6" font-weight="700">VM Onboarding</text>
+  <text x="480" y="357" text-anchor="middle" fill="#cbd5e1" font-size="8.8">Zero Local SPOF</text>
+
+  <!-- Main Body: Right Zone (Central HA Data Center) -->
+  <rect x="530" y="164" width="374" height="340" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="717" y="187" text-anchor="middle" fill="#6ee7b7" font-size="10.4" font-weight="700" letter-spacing="0.4">CENTRAL HA DATA CENTER (CONSOLIDATED TARGET)</text>
+
+  <rect x="548" y="204" width="338" height="82" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.4"/>
+  <text x="717" y="227" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">HA Active Directory, IAM &amp; RADIUS</text>
+  <text x="717" y="247" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Clean AD domain with Least-Privilege RBAC</text>
+  <text x="717" y="267" text-anchor="middle" fill="#34d399" font-size="9.6" font-weight="600">Retirement of legacy 2003/2008 AD domains</text>
+
+  <line x1="717" y1="286" x2="717" y2="304" stroke="#475569" stroke-width="1.8"/>
+
+  <rect x="548" y="304" width="338" height="82" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.4"/>
+  <text x="717" y="327" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Enterprise Hypervisor &amp; License Hub</text>
+  <text x="717" y="347" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Departmental VM migration &amp; OS upgrades</text>
+  <text x="717" y="367" text-anchor="middle" fill="#34d399" font-size="9.6" font-weight="600">Centralized scientific licensing (ex USB keys)</text>
+
+  <line x1="717" y1="386" x2="717" y2="404" stroke="#475569" stroke-width="1.8"/>
+
+  <rect x="548" y="404" width="338" height="82" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.5"/>
+  <text x="717" y="427" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Enterprise SAN Storage &amp; 3-2-1 Backup</text>
+  <text x="717" y="447" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Elimination of degraded RAIDs &amp; failed NAS</text>
+  <text x="717" y="467" text-anchor="middle" fill="#6ee7b7" font-size="9.6" font-weight="600">Automated enterprise backup &amp; 24/7 monitoring</text>
+</svg>

@@ -31,14 +31,15 @@ If you would like to discuss an upcoming project, request an **independent netwo
       <span class="tech-tag">Executive Advisory</span>
       <span class="tech-tag">Security &amp; Network Audit</span>
       <span class="tech-tag">Architecture &amp; Delivery</span>
+      <span class="tech-tag">Training &amp; Speaking</span>
     </div>
   </div>
 </div>
 
 ### Helpful Context for Initial Inquiries
 To help provide an actionable first response, feel free to include a brief note on:
-* **Organizational context** (e.g., industry, number of sites, or current stack).
-* **Primary objective** (e.g., security assessment, NGFW/network redesign, data center consolidation, NIS2 alignment).
+* **Organizational context** (e.g., industry, number of sites, current stack, or conference/training venue).
+* **Primary objective** (e.g., security assessment, NGFW/network redesign, data center consolidation, NIS2 alignment, [corporate IT training or speaking](/en/training/)).
 * **Target timeline** or key operational milestones.
 
 ### Confidentiality & Security Disclosures
@@ -47,4 +48,4 @@ Sensitive technical documentation is routinely handled under mutual Non-Disclosu
 ---
 
 **Michele Ciacci** — Senior ICT Consultant & Security Architect  
-*VAT ID: IT05537440285*
+*VAT ID: IT05784050287*

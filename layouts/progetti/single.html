@@ -1,0 +1,82 @@
+{{- define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    {{- partial "breadcrumbs.html" . }}
+    {{- with .Params.kicker }}
+    <div class="bento-kicker" style="margin-bottom: 0.45rem;">{{ . }}</div>
+    {{- end }}
+    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">{{ .Description }}</div>
+    {{- end }}
+
+    <div class="project-meta-bar">
+      {{- with .Params.sector }}
+      <div class="project-meta-cell">
+        <span class="project-meta-key">{{ if eq $.Lang "it" }}Settore{{ else }}Sector{{ end }}</span>
+        <span class="project-meta-val">{{ . }}</span>
+      </div>
+      {{- end }}
+      {{- with .Params.scale }}
+      <div class="project-meta-cell">
+        <span class="project-meta-key">{{ if eq $.Lang "it" }}Perimetro{{ else }}Scope &amp; Scale{{ end }}</span>
+        <span class="project-meta-val">{{ . }}</span>
+      </div>
+      {{- end }}
+      {{- with .Params.role }}
+      <div class="project-meta-cell">
+        <span class="project-meta-key">{{ if eq $.Lang "it" }}Ruolo{{ else }}Role{{ end }}</span>
+        <span class="project-meta-val">{{ . }}</span>
+      </div>
+      {{- end }}
+    </div>
+
+    {{- with .Params.metrics }}
+    <div class="kpi-grid" style="margin-top: 0.5rem;">
+      {{- range . }}
+      <div class="kpi-item">
+        <span class="kpi-value">{{ .value }}</span>
+        <span class="kpi-label">{{ .label }}</span>
+      </div>
+      {{- end }}
+    </div>
+    {{- end }}
+  </header>
+
+  {{- if .Content }}
+  <div class="post-content md-content">
+    {{- if not (.Param "disableAnchoredHeadings") }}
+    {{- partial "anchored_headings.html" .Content -}}
+    {{- else }}{{ .Content }}{{ end }}
+  </div>
+  {{- end }}
+
+  <footer class="post-footer">
+    {{- with .Params.techTags }}
+    <div class="tech-tags" style="margin: 1.5rem 0;">
+      {{- range . }}
+      <span class="tech-tag">{{ . }}</span>
+      {{- end }}
+    </div>
+    {{- end }}
+
+    <div class="callout-box">
+      {{- if eq .Lang "it" }}
+      <strong>Vuoi approfondire le scelte architetturali di questo progetto?</strong>
+      <p>Nel rispetto degli accordi di riservatezza (NDA), ulteriori dettagli metodologici possono essere discussi in sede di confronto tecnico diretto.</p>
+      <div class="project-bottom-nav">
+        <a class="cta-inline" style="margin-top: 0;" href="/contatti/">Richiedi un confronto tecnico →</a>
+        <a class="project-link-btn" href="/progetti/">← Tutti i Casi Studio</a>
+      </div>
+      {{- else }}
+      <strong>Interested in the architectural approach behind this project?</strong>
+      <p>In compliance with client confidentiality (NDA), further methodological details can be discussed during a direct technical briefing.</p>
+      <div class="project-bottom-nav">
+        <a class="cta-inline" style="margin-top: 0;" href="/en/contact/">Request a technical briefing →</a>
+        <a class="project-link-btn" href="/en/case-studies/">← All Case Studies</a>
+      </div>
+      {{- end }}
+    </div>
+  </footer>
+</article>
+{{- end }}

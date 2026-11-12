@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.2" font-weight="700" letter-spacing="0.8">ARCHITETTURA TARGET DI MASSIMA · SEGREGAZIONE IT/OT &amp; IEC 62443 PER TRASPORTO CRITICO H24</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="10.4">Modello Purdue &amp; Industrial DMZ · Backbone IEEE 802.1aq SPB Multi-VRF · Digital Twin Passivo · Design Authority (MOP / SAT)</text>
+
+  <!-- Row 1 Left: Enterprise IT Domain -->
+  <rect x="44" y="74" width="256" height="114" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="172" y="99" text-anchor="middle" fill="#f8fafc" font-size="11.2" font-weight="700">Dominio Enterprise IT (L4–L5)</text>
+  <text x="172" y="121" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Sistemi Gestionali, Uffici &amp; VoIP Corporate</text>
+  <text x="172" y="141" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Scorporo VRF IT dalle reti di stazione</text>
+  <text x="172" y="164" text-anchor="middle" fill="#38bdf8" font-size="9.4" font-weight="600">Zero accesso diretto verso impianti OT / PLC</text>
+
+  <!-- Conduit IT <-> iDMZ -->
+  <line x1="300" y1="131" x2="340" y2="131" stroke="#38bdf8" stroke-width="2.2"/>
+
+  <!-- Row 1 Center: Industrial DMZ (iDMZ) -->
+  <rect x="340" y="74" width="280" height="114" rx="9" fill="#162033" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="480" y="99" text-anchor="middle" fill="#7dd3fc" font-size="11.2" font-weight="700">Industrial DMZ (iDMZ · Livello 3.5)</text>
+  <text x="480" y="121" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Cluster NGFW HA · Conduits &amp; Ispezione L7</text>
+  <text x="480" y="141" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Jump Host PAM/MFA Terze Parti &amp; Proxy Dati</text>
+  <text x="480" y="164" text-anchor="middle" fill="#34d399" font-size="9.4" font-weight="600">Separazione AD/DNS, Diagnostica &amp; Feed SOC</text>
+
+  <!-- Conduit iDMZ <-> Signaling -->
+  <line x1="620" y1="131" x2="660" y2="131" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5,3"/>
+
+  <!-- Row 1 Right: Safety-Critical Signaling -->
+  <rect x="660" y="74" width="256" height="114" rx="9" fill="#111827" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="788" y="99" text-anchor="middle" fill="#f8fafc" font-size="11.2" font-weight="700">Segnalamento Safety-Critical (SIL)</text>
+  <text x="788" y="121" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Automazione Marcia Treni &amp; Sicurezza</text>
+  <text x="788" y="141" text-anchor="middle" fill="#cbd5e1" font-size="9.6">Isolamento rigoroso · Priorità Safety H24</text>
+  <text x="788" y="164" text-anchor="middle" fill="#fbbf24" font-size="9.4" font-weight="600">Solo flussi diagnostici mediati e controllati</text>
+
+  <!-- Orthogonal Connectors iDMZ -> Row 2 -->
+  <path d="M 420 188 L 420 204 L 255 204 L 255 220" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+  <path d="M 540 188 L 540 204 L 705 204 L 705 220" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <!-- Row 2 Left: SPB Multi-VRF OT Backbone -->
+  <rect x="44" y="220" width="422" height="114" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="255" y="245" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Backbone OT IEEE 802.1aq SPB &amp; Zone di Campo (L0–L3)</text>
+  <text x="255" y="267" text-anchor="middle" fill="#cbd5e1" font-size="9.8">Fabric IS-IS MAC-in-MAC 10G/40G/100G+ · 100+ Siti &amp; 3 DC</text>
+  <text x="255" y="287" text-anchor="middle" fill="#cbd5e1" font-size="9.8">Micro-segmentazione 20+ VRF/ISID: SCADA Trazione, Sottostazioni,</text>
+  <text x="255" y="309" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">PLC Stazioni/Antincendio, TVCC, TETRA, Ricarica EV &amp; APN Flotta</text>
+
+  <!-- Row 2 Right: Passive Zero-Touch Assessment & OT Digital Twin -->
+  <rect x="494" y="220" width="422" height="114" rx="9" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="705" y="245" text-anchor="middle" fill="#f8fafc" font-size="11.4" font-weight="700">Analisi Passiva &quot;Zero-Touch&quot; &amp; Digital Twin OT</text>
+  <text x="705" y="267" text-anchor="middle" fill="#cbd5e1" font-size="9.8">Sonde passive SPAN/TAP su rete brownfield H24 (zero scan attivi)</text>
+  <text x="705" y="287" text-anchor="middle" fill="#cbd5e1" font-size="9.8">Asset Inventory PLC/RTU/SCADA &amp; DPI Modbus / IEC 60870-5-104</text>
+  <text x="705" y="309" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">Simulazione offline policy Zones &amp; Conduits e telemetria SOC</text>
+
+  <!-- Connectors Row 2 -> Row 3 -->
+  <line x1="255" y1="334" x2="255" y2="366" stroke="#34d399" stroke-width="1.8"/>
+  <line x1="705" y1="334" x2="705" y2="366" stroke="#34d399" stroke-width="1.8"/>
+
+  <!-- Row 3: Design Authority, MOP/SAT & IEC 62443 SL-T 3 / NIS2 -->
+  <rect x="44" y="366" width="872" height="130" rx="10" fill="#162033" stroke="#34d399" stroke-width="1.6"/>
+  <text x="480" y="394" text-anchor="middle" fill="#f8fafc" font-size="11.8" font-weight="700">Design Authority Operativa, Ingegneria di Migrazione H24 &amp; Certificazione IEC 62443 (SL-T 3) / NIS2</text>
+  <text x="480" y="418" text-anchor="middle" fill="#cbd5e1" font-size="10.1">Safety-Aware Risk Assessment (HLRA · IEC 62443-3-2), Blueprint Costruttivo HLD/LLD &amp; Matrici Firewall OT</text>
+  <text x="480" y="440" text-anchor="middle" fill="#cbd5e1" font-size="10.1">Piani Operativi di Cantiere, Site Readiness &amp; Method of Procedure (MOP) con Rollback in finestre notturne</text>
+  <text x="480" y="466" text-anchor="middle" fill="#6ee7b7" font-size="9.9" font-weight="600">Validazione Pre-Deploy, Supervisione SAT in campo, Misure Compensative &amp; Compliance Pack IEC 62443-3-3</text>
+</svg>

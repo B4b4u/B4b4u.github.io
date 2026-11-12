@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="1.2">HIGH-LEVEL TARGET ARCHITECTURE · MULTI-HOSPITAL HEALTHCARE BACKBONE</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="11">10G / Dark Fiber Full-Mesh · Dynamic BGP4 (RFC 6598) · Multi-VDOM Geo-HA NGFW · Zero-Trust IoMT</text>
+
+  <rect x="150" y="72" width="660" height="36" rx="8" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="480" y="95" text-anchor="middle" fill="#e2e8f0" font-size="11.8" font-weight="600">10G Multi-Carrier WAN · Regional Healthcare Networks · Remote VPN Access</text>
+
+  <line x1="340" y1="108" x2="340" y2="126" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="620" y1="108" x2="620" y2="126" stroke="#38bdf8" stroke-width="1.8"/>
+
+  <rect x="100" y="126" width="760" height="40" rx="8" fill="#162033" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="480" y="151" text-anchor="middle" fill="#7dd3fc" font-size="11.8" font-weight="700">Geo-Redundant Perimeter NGFW Clusters (VDOMs: Internet · SD-WAN · VPN · Regional Links)</text>
+
+  <line x1="250" y1="166" x2="250" y2="190" stroke="#38bdf8" stroke-width="1.6"/>
+  <line x1="480" y1="166" x2="480" y2="190" stroke="#38bdf8" stroke-width="1.6"/>
+  <line x1="710" y1="166" x2="710" y2="190" stroke="#38bdf8" stroke-width="1.6"/>
+
+  <rect x="52" y="190" width="856" height="148" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="480" y="212" text-anchor="middle" fill="#38bdf8" font-size="11.2" font-weight="700" letter-spacing="0.7">CORE INTERCONNECT MESH / RING · DYNAMIC BGP4 ROUTING (100.64.0.0/10)</text>
+
+  <line x1="160" y1="278" x2="800" y2="278" stroke="#34d399" stroke-width="2.2" opacity="0.75"/>
+  <path d="M 165 248 Q 480 220 795 248" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.65"/>
+  <path d="M 165 308 Q 480 334 795 308" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.65"/>
+
+  <g>
+    <rect x="72" y="236" width="190" height="78" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.6"/>
+    <text x="167" y="264" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">PRIMARY HUB A</text>
+    <text x="167" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10">Main Campus &amp; Primary Data Center</text>
+    <text x="167" y="302" text-anchor="middle" fill="#34d399" font-size="9.8" font-weight="600">ASN Root A · 10G HA</text>
+  </g>
+
+  <g>
+    <rect x="278" y="236" width="190" height="78" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.6"/>
+    <text x="373" y="264" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">HOSPITAL HUB B</text>
+    <text x="373" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10">Acute Care &amp; Geo-DR (Dark Fiber)</text>
+    <text x="373" y="302" text-anchor="middle" fill="#34d399" font-size="9.8" font-weight="600">ASN Root B · Dark Fiber</text>
+  </g>
+
+  <g>
+    <rect x="492" y="236" width="190" height="78" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="587" y="264" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">HOSPITAL SITE C</text>
+    <text x="587" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10">MLAG Core · HA NGFW · Local DC</text>
+    <text x="587" y="302" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">ASN Root C · 10G HA</text>
+  </g>
+
+  <g>
+    <rect x="698" y="236" width="190" height="78" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="793" y="264" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">HOSPITAL SITE D</text>
+    <text x="793" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10">MLAG Core · HA NGFW · PACS Cache</text>
+    <text x="793" y="302" text-anchor="middle" fill="#38bdf8" font-size="9.8" font-weight="600">ASN Root D · 10G HA</text>
+  </g>
+
+  <line x1="167" y1="338" x2="167" y2="364" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="373" y1="338" x2="373" y2="364" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="587" y1="338" x2="587" y2="364" stroke="#38bdf8" stroke-width="1.6"/>
+  <line x1="793" y1="338" x2="793" y2="364" stroke="#38bdf8" stroke-width="1.6"/>
+
+  <rect x="72" y="364" width="816" height="42" rx="8" fill="#162033" stroke="#34d399" stroke-width="1.5"/>
+  <text x="480" y="390" text-anchor="middle" fill="#6ee7b7" font-size="11.5" font-weight="700">Internal &amp; DC NGFW Clusters (VDOMs: DMZ · Wards · IoMT) + Dual HA NAC &amp; NDR Telemetry</text>
+
+  <line x1="198" y1="406" x2="198" y2="434" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="480" y1="406" x2="480" y2="434" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="762" y1="406" x2="762" y2="434" stroke="#64748b" stroke-width="1.6"/>
+
+  <rect x="60" y="434" width="272" height="74" rx="8" fill="#111827" stroke="#475569" stroke-width="1.3"/>
+  <text x="196" y="465" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Primary &amp; DR Data Centers</text>
+  <text x="196" y="487" text-anchor="middle" fill="#94a3b8" font-size="10.2">MLAG Core/ToR + Dedicated OoB Mgmt</text>
+
+  <rect x="344" y="434" width="272" height="74" rx="8" fill="#111827" stroke="#475569" stroke-width="1.3"/>
+  <text x="480" y="465" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">24/7 Hospital Campus LAN</text>
+  <text x="480" y="487" text-anchor="middle" fill="#94a3b8" font-size="10.2">2/3-Tier MLAG · Client / IoMT / OT VLANs</text>
+
+  <rect x="628" y="434" width="272" height="74" rx="8" fill="#111827" stroke="#475569" stroke-width="1.3"/>
+  <text x="764" y="465" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">25+ Territorial Clinics</text>
+  <text x="764" y="487" text-anchor="middle" fill="#94a3b8" font-size="10.2">Dual-Hub IPsec SD-WAN + Local Breakout</text>
+</svg>

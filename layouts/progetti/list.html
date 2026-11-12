@@ -1,0 +1,74 @@
+{{- define "main" }}
+<article class="post-single">
+  <header class="post-header">
+    {{- partial "breadcrumbs.html" . }}
+    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">{{ .Description }}</div>
+    {{- end }}
+  </header>
+
+  {{- if .Content }}
+  <div class="post-content md-content">
+    {{- .Content -}}
+  </div>
+  {{- end }}
+
+  <div class="project-list">
+    {{- range .RegularPages.ByWeight }}
+    <section class="project-card">
+      <div class="project-card-top">
+        {{- with .Params.kicker }}
+        <span class="bento-kicker">{{ . }}</span>
+        {{- end }}
+        {{- with .Params.sector }}
+        <span class="project-sector-pill">{{ . }}</span>
+        {{- end }}
+      </div>
+
+      <h2>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </h2>
+
+      {{- with .Description }}
+      <p class="project-card-desc">{{ . }}</p>
+      {{- end }}
+
+      {{- with .Params.metrics }}
+      <div class="kpi-grid">
+        {{- range . }}
+        <div class="kpi-item">
+          <span class="kpi-value">{{ .value }}</span>
+          <span class="kpi-label">{{ .label }}</span>
+        </div>
+        {{- end }}
+      </div>
+      {{- end }}
+
+      <div class="project-card-footer">
+        <div class="tech-tags">
+          {{- range .Params.techTags }}
+          <span class="tech-tag">{{ . }}</span>
+          {{- end }}
+        </div>
+        <a class="project-link-btn" href="{{ .RelPermalink }}">
+          {{- if eq $.Lang "it" }}Scheda di progetto →{{- else }}Project brief →{{- end -}}
+        </a>
+      </div>
+    </section>
+    {{- end }}
+  </div>
+
+  <div class="callout-box">
+    {{- if eq .Lang "it" }}
+    <strong>Stai valutando un intervento architetturale o di sicurezza analogo?</strong>
+    <p>Ogni progetto viene disegnato sui reali requisiti di continuità operativa, compliance e governance IT della tua organizzazione.</p>
+    <a class="cta-inline" href="/contatti/">Parliamo del tuo scenario →</a>
+    {{- else }}
+    <strong>Planning a similar network, security, or infrastructure initiative?</strong>
+    <p>Every architecture is tailored to your organization's operational continuity, compliance landscape, and IT governance goals.</p>
+    <a class="cta-inline" href="/en/contact/">Discuss your scenario →</a>
+    {{- end }}
+  </div>
+</article>
+{{- end }}

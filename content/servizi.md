@@ -32,7 +32,7 @@ Affianco imprese, gruppi strutturati e direzioni IT nel progettare, mettere in s
       <span class="tech-tag">Zero-Trust IT/OT</span>
       <span class="tech-tag">EDR / SIEM</span>
       <span class="tech-tag">Analisi del Rischio</span>
-      <span class="tech-tag">NIS2 / ISO 27001</span>
+      <span class="tech-tag">NIS2 · ISO 27001 · IEC 62443</span>
     </div>
   </div>
 
@@ -68,7 +68,7 @@ Ogni incarico segue un metodo ingegneristico rigoroso, orientato a non lasciare 
 1. **Assessment & Analisi del Rischio:** mappatura dell'architettura esistente, individuazione dei punti singoli di guasto (*SPOF*), colli di bottiglia ed esposizioni di sicurezza.
 2. **Design Target & PoC:** definizione dell'architettura obiettivo, scelta imparziale dello stack tecnologico e validazione preventiva dei passaggi critici.
 3. **Esecuzione & Cutover Controllato:** messa in produzione pianificata minimizzando le finestre di fermo, con policy *security-by-design* attive dal primo giorno.
-4. **Documentazione & Handover:** consegna di schemi architetturali aggiornati, *runbook* operativi e affiancamento diretto al team IT interno.
+4. **Documentazione & Handover:** consegna di schemi architetturali aggiornati, *runbook* operativi e affiancamento diretto al team IT interno — integrabile con percorsi strutturati di [Formazione Tecnica & Conferenze](/formazione/) su Linux enterprise, sicurezza e crittografia.
 
 <div class="callout-box">
   <strong>Stai pianificando un'evoluzione infrastrutturale o un assessment di sicurezza?</strong>

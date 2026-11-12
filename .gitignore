@@ -3,6 +3,9 @@
 /resources/_gen/
 .hugo_build.lock
 
+# Private un-anonymized project intake documents (NEVER commit)
+/_intake/
+
 # Local agent / IDE metadata
 .agents/
 .DS_Store

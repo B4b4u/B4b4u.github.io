@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="DejaVu Sans, Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="480" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.6" font-weight="700" letter-spacing="0.9">HIGH-LEVEL ARCHITECTURE · REGIONAL VDI DIGITAL WORKSPACE ON 8-NODE HCI &amp; NOC</text>
+  <text x="480" y="54" text-anchor="middle" fill="#94a3b8" font-size="10.8">90+ Regional Offices &amp; Remote Work · HA DMZ ADC Gateways · 25+ VDI Session Hosts · 8-Node HCI Fabric</text>
+
+  <!-- Row 1: Users/Branches & NOC/Fit-Check -->
+  <rect x="56" y="72" width="412" height="52" rx="8" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+  <text x="262" y="94" text-anchor="middle" fill="#f8fafc" font-size="11.6" font-weight="700">90+ Regional Branch Offices &amp; Remote Users</text>
+  <text x="262" y="112" text-anchor="middle" fill="#94a3b8" font-size="10">Regional Intranet · Remote Access · Real-Time UDP/DTLS Audio</text>
+
+  <rect x="492" y="72" width="412" height="52" rx="8" fill="#162033" stroke="#34d399" stroke-width="1.4"/>
+  <text x="698" y="94" text-anchor="middle" fill="#6ee7b7" font-size="11.6" font-weight="700">NOC Observability, Fit-Check &amp; Hardening</text>
+  <text x="698" y="112" text-anchor="middle" fill="#cbd5e1" font-size="10">SNMPv3 &amp; IPMI Probes · EV PKI/TLS · Gateway Patching &amp; AIDE</text>
+
+  <line x1="262" y1="124" x2="262" y2="146" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="698" y1="124" x2="698" y2="146" stroke="#34d399" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+  <!-- Row 2: Perimeter DMZ ADC / Secure Gateway -->
+  <rect x="56" y="146" width="848" height="56" rx="8" fill="#162033" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="480" y="169" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">Perimeter DMZ · HA Application Delivery Controllers (ADC) / Secure Gateways &amp; L7 Proxies</text>
+  <text x="480" y="188" text-anchor="middle" fill="#cbd5e1" font-size="10.2">EV TLS Termination · LDAPS Authentication · Access Portal Load Balancing · Secure VDI Transport</text>
+
+  <!-- Connectors to VDI/Services Zone -->
+  <line x1="168" y1="202" x2="168" y2="226" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="376" y1="202" x2="376" y2="226" stroke="#34d399" stroke-width="1.8"/>
+  <line x1="584" y1="202" x2="584" y2="226" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="792" y1="202" x2="792" y2="226" stroke="#34d399" stroke-width="1.8"/>
+
+  <!-- Row 3: VDI, AD & Scale-Out File Tier -->
+  <rect x="56" y="226" width="848" height="162" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="480" y="248" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="0.6">ENTERPRISE VDI CONTROL PLANE, MULTI-SITE IDENTITY &amp; PROTECTED FILE SERVICES</text>
+
+  <line x1="168" y1="318" x2="792" y2="318" stroke="#475569" stroke-width="1.8" opacity="0.7"/>
+
+  <g>
+    <rect x="72" y="268" width="192" height="96" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="168" y="293" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">HA VDI Control Plane</text>
+    <text x="168" y="315" text-anchor="middle" fill="#cbd5e1" font-size="9.9">4x Access Portals · 2x Brokers</text>
+    <text x="168" y="337" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">SQL Cluster &amp; Logon Tuning</text>
+  </g>
+
+  <g>
+    <rect x="280" y="268" width="192" height="96" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.5"/>
+    <text x="376" y="293" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">25+ Session Host Farm</text>
+    <text x="376" y="315" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Multi-User Shared Desktops</text>
+    <text x="376" y="337" text-anchor="middle" fill="#34d399" font-size="9.6" font-weight="600">Prod &amp; Test Golden Images</text>
+  </g>
+
+  <g>
+    <rect x="488" y="268" width="192" height="96" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="584" y="293" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Multi-Site AD &amp; Core</text>
+    <text x="584" y="315" text-anchor="middle" fill="#cbd5e1" font-size="9.9">4x Domain Controllers (2 Sites)</text>
+    <text x="584" y="337" text-anchor="middle" fill="#38bdf8" font-size="9.6" font-weight="600">HA DHCP · DNS · KMS · GPOs</text>
+  </g>
+
+  <g>
+    <rect x="696" y="268" width="192" height="96" rx="8" fill="#111827" stroke="#34d399" stroke-width="1.5"/>
+    <text x="792" y="293" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">Scale-Out Files &amp; AV</text>
+    <text x="792" y="315" text-anchor="middle" fill="#cbd5e1" font-size="9.9">Distributed File Cluster (4 VMs)</text>
+    <text x="792" y="337" text-anchor="middle" fill="#34d399" font-size="9.6" font-weight="600">2x HA Storage AV Scanners</text>
+  </g>
+
+  <!-- Connectors to HCI Foundation -->
+  <line x1="168" y1="388" x2="168" y2="414" stroke="#38bdf8" stroke-width="1.6"/>
+  <line x1="376" y1="388" x2="376" y2="414" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="584" y1="388" x2="584" y2="414" stroke="#38bdf8" stroke-width="1.6"/>
+  <line x1="792" y1="388" x2="792" y2="414" stroke="#34d399" stroke-width="1.6"/>
+
+  <!-- Row 4: 8-Node HCI Foundation -->
+  <rect x="56" y="414" width="848" height="88" rx="10" fill="#162033" stroke="#34d399" stroke-width="1.6"/>
+  <text x="480" y="447" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">8-NODE DUAL-SOCKET ENTERPRISE HYPERCONVERGED (HCI) CLUSTER · REDUNDANT 10 GbE UPLINKS</text>
+  <text x="480" y="474" text-anchor="middle" fill="#6ee7b7" font-size="10.3" font-weight="600">Distributed Hybrid SSD/HDD Pool · Inline Compression · N-1 Self-Healing Reserve · Unified Control &amp; IPMI OOB</text>
+</svg>
